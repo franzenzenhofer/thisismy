@@ -8,7 +8,10 @@
     "thisismy": "thisismy.js"
   },
   "scripts": {
-    "test": "mocha"
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:coverage": "vitest run --coverage",
+    "test:legacy": "mocha"
   },
   "author": "",
   "license": "ISC",
@@ -29,7 +32,9 @@
     "xmldom": "^0.6.0"
   },
   "devDependencies": {
+    "@vitest/coverage-v8": "^4.0.18",
     "chai": "^4.5.0",
-    "mocha": "^10.8.2"
+    "mocha": "^10.8.2",
+    "vitest": "^4.0.18"
   }
 }
