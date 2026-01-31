@@ -8,6 +8,9 @@
     "thisismy": "thisismy.js"
   },
   "scripts": {
+    "build": "tsc",
+    "typecheck": "tsc --noEmit",
+    "lint": "tsc --noEmit",
     "test": "vitest run",
     "test:watch": "vitest",
     "test:coverage": "vitest run --coverage",
@@ -32,9 +35,11 @@
     "xmldom": "^0.6.0"
   },
   "devDependencies": {
+    "@types/node": "^25.1.0",
     "@vitest/coverage-v8": "^4.0.18",
     "chai": "^4.5.0",
     "mocha": "^10.8.2",
+    "typescript": "^5.9.3",
     "vitest": "^4.0.18"
   }
 }

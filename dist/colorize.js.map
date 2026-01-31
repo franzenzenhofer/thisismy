@@ -1,0 +1,1 @@
+{"version":3,"file":"colorize.js","sourceRoot":"","sources":["../src/colorize.ts"],"names":[],"mappings":"AAAA;;;GAGG;AAIH,MAAM,UAAU,QAAQ,CAAC,GAAW,EAAE,SAAoB,EAAE,OAAwB;IAClF,IAAI,OAAO,CAAC,MAAM,IAAI,OAAO,CAAC,OAAO;QAAE,OAAO,GAAG,CAAC;IAClD,OAAO,SAAS,CAAC,GAAG,CAAC,CAAC;AACxB,CAAC"}

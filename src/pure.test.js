@@ -27,7 +27,7 @@ import {
   mergeOptions,
   extendedBinaryExtensions,
   defaultIgnores
-} from './pure.js';
+} from './index.js';
 
 // =============================================================================
 // parseSizeLimit
